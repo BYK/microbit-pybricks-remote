@@ -64,13 +64,9 @@ This uses the same protocol Pybricks uses for hub-to-hub communication.
 The `pxt-pybricks-ble` extension needs to be published as a GitHub repository
 so MakeCode can import it:
 
-1. Create a new GitHub repo (e.g., `your-username/pxt-pybricks-ble`)
-2. Upload the contents of the [`pxt-pybricks-ble/`](pxt-pybricks-ble/) folder:
-   - `pxt.json` — extension manifest
-   - `pybricks.ts` — TypeScript API with block definitions
-   - `pybricks.cpp` — C++ shim for raw BLE advertising
-   - `README.md` — extension documentation
-   - `test.ts` — test file
+The extension is already published at **https://github.com/BYK/pxt-pybricks-ble**.
+
+You can import it directly in MakeCode using this URL.
 
 ### Step 4: Create the micro:bit remote control program (5 min)
 
